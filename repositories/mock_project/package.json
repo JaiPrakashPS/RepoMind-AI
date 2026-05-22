@@ -1,0 +1,15 @@
+{
+  "name": "mock-repomind-app",
+  "version": "1.0.0",
+  "description": "A mock project for testing RepoMind AI parsing and indexing modules.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.3",
+    "jsonwebtoken": "^9.0.0",
+    "dotenv": "^16.0.3"
+  }
+}

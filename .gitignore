@@ -1,0 +1,26 @@
+# Python caches and byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Vector database folders
+chroma_db/
+.chroma/
+
+# Uploaded and cloned repositories
+repositories/temp_uploads/
+repositories/cloned/
+repositories/extracted/
+
+# Local configuration / secrets
+.env
+*.api_key
+
+# OS specific files
+.DS_Store
+Thumbs.db
